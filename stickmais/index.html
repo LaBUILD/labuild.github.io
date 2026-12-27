@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>StickMais</title>
+<meta name="description" content="Crie suas próprias figurinhas com foto, vídeo e som.">
+<link rel="icon" href="icone.png">
+<style>
+@font-face{font-family:Fredoka;src:url(fredoka.ttf);font-weight:300 700;font-stretch:75% 125%;font-display:swap}
+:root{--fundo:#F54D83;--folha:#fff;--tinta:#3A0A24;--suave:#7A4A60;--bloco:#FFE9F0;--linha:#FFD3E0;--link:#7A1145}
+@media(prefers-color-scheme:dark){:root{--fundo:#1A0711;--folha:#2A101D;--tinta:#FFE9F1;--suave:#D3A7BB;--bloco:#42192D;--linha:#5A2640;--link:#FFB3CE}}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;background:var(--fundo);color:var(--tinta);font:400 16px/1.6 Fredoka,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 24px;background:var(--folha);border-radius:32px}
+h1,h2{font-weight:600;font-stretch:78%;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:48px;margin:0 0 8px}
+h2{font-size:28px;margin:48px 0 8px}
+p,ul{margin:0 0 16px;max-width:65ch}
+ul{padding-left:20px}
+li{margin-bottom:8px}
+b{font-weight:600}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid;outline-offset:3px;border-radius:4px}
+.data{color:var(--suave)}
+.resumo{background:var(--bloco);border-radius:24px;padding:24px;margin:32px 0 0}
+.resumo h2{margin-top:0}
+.resumo ul{margin-bottom:0}
+@media(max-width:480px){main{padding:24px 16px;border-radius:24px}h1{font-size:40px}}
+.topo{display:flex;align-items:center;gap:16px;margin-bottom:24px;font-size:24px;font-weight:500}.topo img{width:64px;border-radius:16px}.tela{display:block;width:min(100%,360px);height:auto;border-radius:32px;margin:32px auto 0}
+</style>
+</head>
+<body>
+<main>
+<div class="topo"><img src="icone.png" alt="" width="64" height="64">StickMais</div>
+<h1>Mais você em cada figurinha</h1>
+<p>Crie figurinhas para o WhatsApp com suas fotos, vídeos e sons. Sem centenas de pacotes que você nunca vai usar e sem anúncio que toma a tela.</p>
+<img class="tela" src="tela.webp" width="720" height="1512" alt="Tela inicial do StickMais, com as opções Foto, Vídeo ou GIF, Link e Várias de uma vez">
+<h2>Google Drive</h2>
+<p>O login com Google é opcional. Ele serve só para guardar e recuperar suas figurinhas em uma pasta reservada ao StickMais no seu próprio Drive.</p>
+<h2>Contato</h2>
+<p>La.BUILD<br><a href="mailto:realcotacao@gmail.com">realcotacao@gmail.com</a></p>
+<p><a href="privacidade.html">Política de Privacidade</a></p>
+</main>
+</body>
+</html>
